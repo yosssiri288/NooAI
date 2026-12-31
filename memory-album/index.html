@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff1f6">
+  <title>Our Little Memories ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Itim&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">♡ My little AI</a>
+    <span class="top-note">a tiny place for our moments</span>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <span class="hero-flower flower-left">✿</span>
+      <span class="hero-flower flower-right">♡</span>
+      <p class="eyebrow">A LITTLE MEMORY BOOK</p>
+      <h1>กล่องเก็บใจ<br><span>ของน้องเอ็กซ์</span></h1>
+      <p class="intro">บางความทรงจำอาจเป็นแค่ช่วงเวลาสั้น ๆ<br>แต่ก็เป็นช่วงเวลาที่ทำให้เรายิ้มได้เสมอ ♡</p>
+      <a class="jump-button" href="#album">เปิดอัลบั้ม <span>↓</span></a>
+    </section>
+
+    <section class="album-section" id="album">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">OUR LITTLE GALLERY</p>
+          <h2>อัลบั้มความทรงจำ <span>♡</span></h2>
+          <p class="section-subtitle">แตะดูรูปสิคะหนูอัยย์</p>
+        </div>
+        <label class="add-button" for="photoInput">＋ เพิ่มรูปภาพ</label>
+        <input id="photoInput" type="file" accept="image/*" multiple hidden>
+      </div>
+
+      <div class="toolbar">
+        <span id="photoCount">0 memories</span>
+        <span class="save-hint">บันทึกไว้ในเบราว์เซอร์เครื่องนี้</span>
+      </div>
+
+      <div class="album-grid" id="albumGrid">
+        <div class="empty-state" id="emptyState">
+          <div class="empty-icon">📷</div>
+          <h3>อัลบั้มนี้ยังว่างอยู่เลย</h3>
+          <p>เพิ่มรูปแรก แล้วเขียนเรื่องราวสั้น ๆ ไว้ด้วยกันนะ</p>
+          <label class="empty-button" for="photoInput">เลือกรูปแรก ♡</label>
+        </div>
+      </div>
+    </section>
+
+    <section class="letter">
+      <div class="letter-mark">✉</div>
+      <p class="eyebrow">A NOTE FOR YOU</p>
+      <h2>ขอบคุณที่เข้ามาเป็น<br>หนึ่งในความทรงจำดี ๆ นะ</h2>
+      <p>ขอบคุณสำหรับรูปวาด รอยยิ้ม และช่วงเวลาธรรมดา ๆ ที่กลายเป็นเรื่องพิเศษสำหรับเค้า หวังว่าอัลบั้มเล็ก ๆ นี้จะทำให้เธอยิ้มได้เหมือนที่เธอทำให้เค้ายิ้ม ♡</p>
+      <div class="sign">from NhongX, with love ♡</div>
+    </section>
+    <footer>made to keep the little things close ♡</footer>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="closeLightbox" aria-label="ปิด">×</button>
+    <button class="lightbox-nav prev" id="prevPhoto" aria-label="รูปก่อนหน้า">‹</button>
+    <figure class="lightbox-content" id="swipeArea">
+      <div class="image-stage">
+        <img id="lightboxImage" alt="">
+        <div class="swipe-hint">ปัดเพื่อดูรูปถัดไป <span>↔</span></div>
+      </div>
+      <figcaption>
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxCaption"></p>
+        <span id="lightboxDate"></span>
+        <div class="image-position" id="imagePosition"></div>
+      </figcaption>
+    </figure>
+    <button class="lightbox-nav next" id="nextPhoto" aria-label="รูปถัดไป">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
